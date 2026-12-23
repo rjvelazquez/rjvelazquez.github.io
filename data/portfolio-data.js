@@ -90,7 +90,7 @@ export const profile = {
     'Taller Crea tu primera app con React',
     'Introducción al Desarrollo Web I'
   ],
-  languages: ['Español · nativo', 'Inglés · básico', 'Árabe · básico'],
+  languages: ['Español · nativo', 'Inglés · intermedio (lectura)', 'Árabe · básico'],
   skillGroups: [
     {
       title: 'Producto & Frontend',
