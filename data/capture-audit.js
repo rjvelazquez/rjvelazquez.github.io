@@ -1,6 +1,17 @@
 // Verificacion de interfaces publicas; accesos restringidos no son capturas de producto.
 export const captureAudit = [
   {
+    "id": "orbi",
+    "requestedUrl": "https://orbi.pixeocreativestudio.com/",
+    "finalUrl": "https://orbi.pixeocreativestudio.com/",
+    "status": "captured",
+    "title": "Orbi: chatbots para WhatsApp, Instagram y más | Pide tu demo",
+    "image": "/assets/img/projects/2026-12-23/orbi.png",
+    "verifiedAt": "2026-12-23T01:05:57-04:00",
+    "verdict": "valid",
+    "reason": "Interfaz pública renderizada y verificada visualmente."
+  },
+  {
     "id": "vamonos",
     "requestedUrl": "https://vamonos-ve.com/",
     "finalUrl": "https://vamonos-ve.com/",
