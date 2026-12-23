@@ -94,11 +94,11 @@ export const profile = {
   skillGroups: [
     {
       title: 'Producto & Frontend',
-      items: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'Tailwind', 'Material UI', 'Radix UI', 'TanStack Query', 'Zustand']
+      items: ['React', 'Next.js', 'Angular', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'Tailwind', 'Material UI', 'Radix UI', 'TanStack Query', 'Zustand']
     },
     {
       title: 'Mobile',
-      items: ['Flutter', 'Dart', 'Bloc / Cubit', 'go_router', 'Autenticación biométrica', 'Almacenamiento seguro', 'ML Kit', 'Google Maps', 'Notificaciones push']
+      items: ['Flutter', 'Dart', 'Ionic', 'Bloc / Cubit', 'go_router', 'Autenticación biométrica', 'Almacenamiento seguro', 'ML Kit', 'Google Maps', 'Notificaciones push']
     },
     {
       title: 'Backend & Datos',
@@ -110,7 +110,7 @@ export const profile = {
     },
     {
       title: 'Cloud & Operación',
-      items: ['Firebase', 'AWS', 'Google Cloud', 'Docker', 'Kubernetes (manifiestos)', 'Prometheus', 'Grafana', 'Git', 'VMware', 'Active Directory', 'ServiceNow']
+      items: ['Firebase', 'AWS', 'Azure', 'Microsoft Entra ID', 'Google Cloud', 'Docker', 'Kubernetes (manifiestos)', 'Prometheus', 'Grafana', 'Git', 'VMware', 'Active Directory', 'ServiceNow']
     },
     {
       title: 'IA & Automatización',
@@ -170,7 +170,7 @@ const baselineCases = [
     kicker: 'HealthTech · Puerto Rico',
     summary: 'Sistema de gestión clínica para centralizar pacientes, planes médicos, documentos y procesos operativos.',
     role: 'Desarrollo full stack e integración de procesos',
-    stack: ['React', 'Node.js', 'PostgreSQL', 'Microsoft 365', 'AWS', 'Automatización documental'],
+    stack: ['React', 'Node.js', 'PostgreSQL', 'AWS', 'Azure', 'Microsoft 365', 'Automatización documental'],
     url: 'https://multiplatformpr.com/',
     image: '',
     visual: 'health',
@@ -511,7 +511,7 @@ const repositoryGroups = [
     id: 'multi-platform-pr',
     name: 'Multi Platform PR · gestión clínica',
     summary: 'Sistema HealthTech para pacientes, planes médicos, documentos, comunicaciones y procesos de clínicas en Puerto Rico.',
-    tech: ['React', 'Node.js', 'PostgreSQL', 'Redis', 'AWS', 'Microsoft Graph'],
+    tech: ['React', 'Node.js', 'PostgreSQL', 'Redis', 'AWS', 'Azure', 'Microsoft Graph'],
     visibility: 'private',
     repos: ['mhcpfrontend', 'MHPFrontend', 'mhcp-frontend', 'MHPBackend']
   },
