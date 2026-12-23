@@ -118,7 +118,7 @@ export const profile = {
     },
     {
       title: 'Desarrollo asistido por IA',
-      items: ['Claude Code', 'Codex', 'GPT', 'Kimi K3', 'OpenCode', 'LM Studio', 'Antigravity', 'Cursor']
+      items: ['Claude Code', 'Codex', 'GPT', 'Kimi K3', 'OpenCode', 'LM Studio', 'Antigravity', 'Cursor', 'Servidores MCP']
     }
   ]
 };
@@ -143,7 +143,7 @@ const baselineCases = [
     kicker: 'Agentes IA · Mensajería',
     summary: 'Bandeja y agentes de IA para atender y vender por WhatsApp, Instagram y otros canales, con respuestas basadas en el conocimiento del negocio, notas de voz transcritas y lectura de comprobantes de pago. Basado en ChatbotX, de código abierto.',
     role: 'Adaptación del producto y desarrollo de funciones de IA, pagos y canales',
-    stack: ['Next.js', 'TypeScript', 'Vercel AI SDK', 'RAG', 'pgvector', 'Whisper', 'BullMQ', 'Drizzle'],
+    stack: ['Next.js', 'TypeScript', 'Vercel AI SDK', 'RAG', 'MCP', 'pgvector', 'Whisper', 'BullMQ', 'Drizzle'],
     url: 'https://orbi.pixeocreativestudio.com/',
     image: '',
     visual: 'ai',

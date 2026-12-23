@@ -1,4 +1,4 @@
-const VERSION = '2.0.10';
+const VERSION = '2.0.11';
 const CACHE_NAME = `rv-portfolio-${VERSION}`;
 const PRECACHE = [
   '/',
