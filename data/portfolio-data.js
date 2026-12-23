@@ -94,19 +94,27 @@ export const profile = {
   skillGroups: [
     {
       title: 'Producto & Frontend',
-      items: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'Flutter', 'HTML', 'CSS', 'Material UI', 'Tailwind']
+      items: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'Tailwind', 'Material UI', 'Radix UI', 'TanStack Query', 'Zustand']
+    },
+    {
+      title: 'Mobile',
+      items: ['Flutter', 'Dart', 'Bloc / Cubit', 'go_router', 'Autenticación biométrica', 'Almacenamiento seguro', 'ML Kit', 'Google Maps', 'Notificaciones push']
     },
     {
       title: 'Backend & Datos',
-      items: ['Node.js', 'NestJS', 'PHP', 'Laravel', 'Python', 'REST APIs', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis']
+      items: ['Node.js', 'NestJS', 'Express', 'PHP', 'Laravel', 'Python', 'FastAPI', 'REST APIs', 'Socket.IO', 'TypeORM', 'Prisma', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'WooCommerce']
+    },
+    {
+      title: 'Arquitectura & Calidad',
+      items: ['Microservicios', 'RabbitMQ', 'Eventos con outbox', 'Circuit breaker', 'JWT / Passport', 'Monorepos', 'Jest', 'Vitest', 'Playwright', 'Pruebas de integración Flutter']
     },
     {
       title: 'Cloud & Operación',
-      items: ['Firebase', 'AWS', 'Google Cloud', 'Docker', 'Git', 'VMware', 'Active Directory', 'ServiceNow']
+      items: ['Firebase', 'AWS', 'Google Cloud', 'Docker', 'Kubernetes (manifiestos)', 'Prometheus', 'Grafana', 'Git', 'VMware', 'Active Directory', 'ServiceNow']
     },
     {
       title: 'IA & Automatización',
-      items: ['Gemini', 'Genkit', 'MediaPipe', 'Agentes IA', 'WhatsApp', 'Email automation', 'Computer Vision', 'Workflows']
+      items: ['Gemini', 'Genkit', 'OpenAI API', 'Claude Code', 'MediaPipe', 'Agentes IA', 'WhatsApp', 'Email automation', 'Computer Vision', 'Workflows']
     }
   ]
 };
@@ -118,7 +126,7 @@ const baselineCases = [
     kicker: 'Mobility · Delivery · FinTech',
     summary: 'Super app para taxi, mototaxi, delivery, comercios locales y billetera digital con tasa BCV.',
     role: 'Producto, arquitectura y desarrollo full stack/móvil',
-    stack: ['Flutter', 'React Admin', 'NestJS', 'PostgreSQL', 'MongoDB', 'Redis', 'Docker'],
+    stack: ['Flutter', 'NestJS', 'React', 'PostgreSQL', 'RabbitMQ', 'MongoDB', 'Redis', 'Docker'],
     url: 'https://vamonos-ve.com/',
     image: '/assets/img/projects/vamonos.webp',
     status: 'Producción',
