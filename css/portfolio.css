@@ -809,6 +809,10 @@
     padding: clamp(1.4rem, 3vw, 2rem);
   }
 
+  .skill-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .skill-card h3 {
     font-size: 1.3rem;
   }

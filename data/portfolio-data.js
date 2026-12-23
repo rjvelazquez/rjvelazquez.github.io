@@ -114,7 +114,11 @@ export const profile = {
     },
     {
       title: 'IA & Automatización',
-      items: ['Agentes IA', 'Function calling', 'RAG', 'Embeddings', 'Vercel AI SDK', 'Gemini', 'OpenAI API', 'Claude', 'Claude Code', 'Genkit', 'Whisper', 'Cloud Vision', 'MediaPipe', 'Transformers', 'LightGBM / FreqAI', 'WhatsApp', 'Email automation', 'Workflows']
+      items: ['Agentes IA', 'Function calling', 'RAG', 'Embeddings', 'Vercel AI SDK', 'Gemini', 'OpenAI API', 'Claude', 'Genkit', 'Whisper', 'Cloud Vision', 'MediaPipe', 'Transformers', 'LightGBM / FreqAI', 'WhatsApp', 'Email automation', 'Workflows']
+    },
+    {
+      title: 'Desarrollo asistido por IA',
+      items: ['Claude Code', 'Codex', 'GPT', 'Kimi K3', 'OpenCode', 'LM Studio', 'Antigravity', 'Cursor']
     }
   ]
 };
