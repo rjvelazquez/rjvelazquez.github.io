@@ -54,7 +54,7 @@ profile.experience.forEach((experience) => {
   experienceList.append(article);
 });
 
-const selectedProjectIds = ['vamonos', 'fast-sport-timing', 'multi-platform-pr', 'vig-mortgage', 'vale-pintos', 'brytiago', 'pixeo'];
+const selectedProjectIds = ['vamonos', 'orbi', 'fast-sport-timing', 'multi-platform-pr', 'vig-mortgage', 'vale-pintos', 'brytiago', 'pixeo'];
 const projectList = document.querySelector('[data-cv-projects]');
 cases.filter((project) => selectedProjectIds.includes(project.id)).forEach((project) => {
   const article = document.createElement('article');

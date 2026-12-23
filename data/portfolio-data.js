@@ -102,11 +102,11 @@ export const profile = {
     },
     {
       title: 'Backend & Datos',
-      items: ['Node.js', 'NestJS', 'Express', 'PHP', 'Laravel', 'Python', 'FastAPI', 'REST APIs', 'Socket.IO', 'TypeORM', 'Prisma', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'WooCommerce']
+      items: ['Node.js', 'NestJS', 'Express', 'PHP', 'Laravel', 'Python', 'FastAPI', 'REST APIs', 'Socket.IO', 'TypeORM', 'Prisma', 'Drizzle', 'PostgreSQL', 'pgvector', 'MySQL', 'MongoDB', 'Redis', 'WooCommerce']
     },
     {
       title: 'Arquitectura & Calidad',
-      items: ['Microservicios', 'RabbitMQ', 'Eventos con outbox', 'Circuit breaker', 'JWT / Passport', 'Monorepos', 'Jest', 'Vitest', 'Playwright', 'Pruebas de integración Flutter']
+      items: ['Microservicios', 'RabbitMQ', 'BullMQ', 'Eventos con outbox', 'Circuit breaker', 'JWT / Passport', 'Monorepos', 'Jest', 'Vitest', 'Playwright', 'Pruebas de integración Flutter']
     },
     {
       title: 'Cloud & Operación',
@@ -114,7 +114,7 @@ export const profile = {
     },
     {
       title: 'IA & Automatización',
-      items: ['Gemini', 'Genkit', 'OpenAI API', 'Claude Code', 'MediaPipe', 'Agentes IA', 'WhatsApp', 'Email automation', 'Computer Vision', 'Workflows']
+      items: ['Agentes IA', 'Function calling', 'RAG', 'Embeddings', 'Vercel AI SDK', 'Gemini', 'OpenAI API', 'Claude', 'Claude Code', 'Genkit', 'Whisper', 'Cloud Vision', 'MediaPipe', 'Transformers', 'LightGBM / FreqAI', 'WhatsApp', 'Email automation', 'Workflows']
     }
   ]
 };
@@ -124,14 +124,28 @@ const baselineCases = [
     id: 'vamonos',
     name: 'Vámonos VE',
     kicker: 'Mobility · Delivery · FinTech',
-    summary: 'Super app para taxi, mototaxi, delivery, comercios locales y billetera digital con tasa BCV.',
+    summary: 'Super app para taxi, mototaxi, delivery, comercios locales y billetera digital con tasa BCV. Usa Gemini y Vision en su asistente de operaciones y en la lectura de documentos.',
     role: 'Producto, arquitectura y desarrollo full stack/móvil',
-    stack: ['Flutter', 'NestJS', 'React', 'PostgreSQL', 'RabbitMQ', 'MongoDB', 'Redis', 'Docker'],
+    stack: ['Flutter', 'NestJS', 'React', 'PostgreSQL', 'RabbitMQ', 'MongoDB', 'Redis', 'Docker', 'Gemini', 'Cloud Vision'],
     url: 'https://vamonos-ve.com/',
     image: '/assets/img/projects/vamonos.webp',
     status: 'Producción',
     featured: true,
-    categories: ['mobile', 'backend', 'fintech', 'production']
+    categories: ['mobile', 'backend', 'ai', 'fintech', 'production']
+  },
+  {
+    id: 'orbi',
+    name: 'Orbi',
+    kicker: 'Agentes IA · Mensajería',
+    summary: 'Bandeja y agentes de IA para atender y vender por WhatsApp, Instagram y otros canales, con respuestas basadas en el conocimiento del negocio, notas de voz transcritas y lectura de comprobantes de pago. Basado en ChatbotX, de código abierto.',
+    role: 'Adaptación del producto y desarrollo de funciones de IA, pagos y canales',
+    stack: ['Next.js', 'TypeScript', 'Vercel AI SDK', 'RAG', 'pgvector', 'Whisper', 'BullMQ', 'Drizzle'],
+    url: 'https://orbi.pixeocreativestudio.com/',
+    image: '',
+    visual: 'ai',
+    status: 'Producción',
+    featured: true,
+    categories: ['web', 'backend', 'ai', 'automation', 'production']
   },
   {
     id: 'fast-sport-timing',
@@ -403,15 +417,15 @@ const baselineCases = [
     id: 'smartfile-organizer',
     name: 'SmartFile Organizer',
     kicker: 'Desktop · Local-first',
-    summary: 'Aplicación Windows para auditoría de disco, duplicados y organización segura mediante acciones reversibles.',
+    summary: 'Aplicación Windows para auditoría de disco, duplicados y organización segura mediante acciones reversibles, con clasificación local de documentos por IA.',
     role: 'Diseño de producto e ingeniería desktop',
-    stack: ['Python', 'PySide6', 'SQLite', 'USN Journal', 'SHA-256', 'PyInstaller'],
+    stack: ['Python', 'PySide6', 'SQLite', 'Transformers', 'USN Journal', 'SHA-256', 'PyInstaller'],
     url: '',
     image: '',
     visual: 'desktop',
     status: 'Proyecto privado',
     featured: false,
-    categories: ['desktop', 'security', 'private']
+    categories: ['desktop', 'ai', 'security', 'private']
   },
   {
     id: 'topee-topee',
@@ -751,7 +765,7 @@ export const cases = [...baselineCases, ...additionalCases].map((project) => {
   if (project.id === 'pixeo') result.url = 'https://pixeocreativestudio.com/';
   return result;
 }).sort((a, b) => {
-  const priority = ['vamonos', 'hapkido-score-system', 'fast-sport-timing'];
+  const priority = ['vamonos', 'orbi', 'hapkido-score-system', 'fast-sport-timing'];
   return (priority.includes(a.id) ? priority.indexOf(a.id) : priority.length)
     - (priority.includes(b.id) ? priority.indexOf(b.id) : priority.length);
 });
