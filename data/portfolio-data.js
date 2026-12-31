@@ -152,6 +152,19 @@ const baselineCases = [
     categories: ['web', 'backend', 'ai', 'automation', 'production']
   },
   {
+    id: 'hapkido-arena',
+    name: 'Hapkido Arena',
+    kicker: 'Videojuego 3D · Hapkido',
+    summary: 'Juego de hapkido en 3D, gratis en el navegador, en la computadora o en el teléfono. Empiezas con cinturón blanco, aprendes las técnicas en el dojang y peleas en el torneo con reglas de competencia, solo o con amigos.',
+    role: 'Diseño y desarrollo del juego',
+    stack: ['Three.js', 'React', 'TypeScript', 'React Three Fiber', 'MediaPipe', 'Cloudflare Workers', 'Firebase Hosting'],
+    url: 'https://hapkido-arena.web.app/',
+    image: '/assets/img/projects/2026-12-30/hapkido-arena.webp',
+    status: 'Producción',
+    featured: true,
+    categories: ['web', 'sporttech', 'entertainment', 'production']
+  },
+  {
     id: 'fast-sport-timing',
     name: 'Fast Sport Timing',
     kicker: 'SportTech · RFID',
@@ -587,7 +600,7 @@ const repositoryGroups = [
     summary: 'Gestión de asociación, marcadores, torneos, revisión de combate y corrección de postura con visión computacional.',
     tech: ['React', 'Firebase', 'MediaPipe', 'WebRTC', 'Docker', 'PDF'],
     visibility: 'private',
-    repos: ['HKD-Cojedes', 'hapkido-score-system', 'Hapkido-VAR-System', 'martial-score', 'Hapkido', 'system-competition-hapkido']
+    repos: ['HKD-Cojedes', 'hapkido-score-system', 'Hapkido-VAR-System', 'martial-score', 'Hapkido', 'system-competition-hapkido', 'hapkido-arena']
   },
   {
     id: 'study-learn',
@@ -687,7 +700,7 @@ const repositoryCaseIds = {
   'whatsapp-notificaciones': 'whatsapp-notification-api',
   'HKD-Cojedes': 'hapkido-cojedes', 'hapkido-score-system': 'hapkido-score-system',
   'martial-score': 'martial-score', Hapkido: 'hapkido-hyung-coach',
-  'system-competition-hapkido': 'system-competition-hapkido',
+  'system-competition-hapkido': 'system-competition-hapkido', 'hapkido-arena': 'hapkido-arena',
   'pos.studyandlearnpr.com': 'study-learn-pos', 'sign.studyandlearnpr.com': 'study-learn-sign',
   'ruedaycorre.com': 'rueda-y-corre', ruedaycorreBackend: 'rueda-y-corre',
   RuedaYCorreadmin: 'rueda-y-corre', 'rueda-y-corre-admin': 'rueda-y-corre',
@@ -769,7 +782,7 @@ export const cases = [...baselineCases, ...additionalCases].map((project) => {
   if (project.id === 'pixeo') result.url = 'https://pixeocreativestudio.com/';
   return result;
 }).sort((a, b) => {
-  const priority = ['vamonos', 'orbi', 'hapkido-score-system', 'fast-sport-timing'];
+  const priority = ['vamonos', 'orbi', 'hapkido-arena', 'hapkido-score-system', 'fast-sport-timing'];
   return (priority.includes(a.id) ? priority.indexOf(a.id) : priority.length)
     - (priority.includes(b.id) ? priority.indexOf(b.id) : priority.length);
 });

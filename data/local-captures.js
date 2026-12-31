@@ -1,6 +1,13 @@
 // Interfaces locales verificadas y material historico identificado.
 export const localCaptures = [
   {
+    "id": "hapkido-arena",
+    "image": "/assets/img/projects/2026-12-30/hapkido-arena.webp",
+    "imageType": "live",
+    "captureVerifiedAt": "2026-12-30",
+    "imageCaption": "Captura de un combate del juego · 2026-12-30"
+  },
+  {
     "id": "calendario-operativo",
     "image": "/assets/img/projects/2026-09-08/calendario-operativo-local.png",
     "imageType": "local",
